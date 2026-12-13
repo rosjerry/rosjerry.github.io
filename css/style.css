@@ -34,6 +34,7 @@
   --bg: #11110f;
   --bg-elev: #1a1916;
   --fg: #efeae1;
+  --lede: #d9d3c8;
   --muted: #9a9488;
   --line: #2c2b26;
   --accent: #e2c089;
@@ -55,6 +56,17 @@
 html {
   color-scheme: dark;
   scroll-behavior: smooth;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3eee6;
+  --bg-elev: #e8e2d6;
+  --fg: #1a1916;
+  --lede: #3f3c36;
+  --muted: #6f6a62;
+  --line: #ddd6c8;
+  --accent: #9a7040;
 }
 
 body {
@@ -134,9 +146,57 @@ a:hover {
   color: var(--accent);
 }
 
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
 .nav {
   display: flex;
   gap: 1.25rem;
+}
+
+.theme-toggle {
+  appearance: none;
+  margin: 0;
+  padding: 0.2rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  display: inline-flex;
+  border-radius: 0.3rem;
+}
+
+.theme-toggle:hover {
+  color: var(--fg);
+}
+
+.theme-toggle svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.theme-toggle .icon-sun {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle .icon-moon {
+  display: none;
+  fill: currentColor;
+}
+
+html[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+html[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
 }
 
 .nav a {
@@ -184,7 +244,7 @@ h2 {
   margin: 0 0 1.4rem;
   max-width: var(--max);
   font-size: 1.15rem;
-  color: #d9d3c8;
+  color: var(--lede);
 }
 
 .points {
@@ -333,7 +393,7 @@ h2 {
 .contact p {
   margin: 0 0 1.25rem;
   max-width: var(--max);
-  color: #d9d3c8;
+  color: var(--lede);
 }
 
 .contact-list {

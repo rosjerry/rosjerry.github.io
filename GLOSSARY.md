@@ -27,3 +27,19 @@ _Avoid_: hire me, contact form, CTA
 **CV**:
 The downloadable PDF of Rostomi's curriculum vitae.
 _Avoid_: resume, resume page
+
+**Theme**:
+The visual appearance of the User Site. Either Dark Theme or Light Theme.
+_Avoid_: mode, color scheme, appearance, colour scheme
+
+**Dark Theme**:
+The default Theme of the User Site. Warm charcoal background, cream type, gold accent.
+_Avoid_: dark mode, default mode
+
+**Light Theme**:
+The optional Theme. Warm paper background, dark ink, and a darker gold accent so links stay readable on paper.
+_Avoid_: light mode, day mode
+
+**Theme Toggle**:
+The header control that switches between Dark Theme and Light Theme. There is no “follow the operating system” option.
+_Avoid_: theme switch, dark mode toggle, appearance control
