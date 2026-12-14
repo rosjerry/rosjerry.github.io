@@ -13,11 +13,11 @@ The GitHub-native summary in the `rosjerry/rosjerry` repository. It points at th
 _Avoid_: bio, GitHub profile, about
 
 **Featured Work**:
-The six portfolio items already written in the Profile README (Multi212 Android, Multi212.app, OMOFOX Transportation Dashboard, Autostrada.ge, Startupgrind.ge, OMOFOX.COM). Public repositories are not Featured Work.
+The six portfolio items already written in the Profile README (Multi212 Android, Multi212.app, OMOFOX Transportation Dashboard, Autostrada.ge, Startupgrind.ge, OMOFOX.COM). Public repositories are not Featured Work. Currently hidden on Home and omitted from the header.
 _Avoid_: projects, repos, portfolio items
 
 **Home**:
-The single page of the User Site. It holds the intro, Public GitHub Activity, Featured Work, and Contact.
+The single page of the User Site. It holds the intro, Public GitHub Activity, and Contact.
 _Avoid_: landing, index, homepage
 
 **Public GitHub Activity**:

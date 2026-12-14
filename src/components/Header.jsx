@@ -9,7 +9,6 @@ export default function Header() {
           {SITE_NAME}
         </Link>
         <nav className="nav" aria-label="Primary">
-          <a href="/#work">Work</a>
           <a href="/#contact">Contact</a>
         </nav>
       </div>
