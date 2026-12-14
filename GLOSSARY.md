@@ -17,12 +17,20 @@ The six portfolio items already written in the Profile README (Multi212 Android,
 _Avoid_: projects, repos, portfolio items
 
 **Home**:
-The single page of the User Site. It holds the intro, Public GitHub Activity, and Contact.
+The single page of the User Site. It holds the intro, Public GitHub Activity, Updates, and Contact.
 _Avoid_: landing, index, homepage
 
 **Public GitHub Activity**:
 The contribution heatmap on Home. It is built from public GitHub contribution data and does not use a personal access token.
 _Avoid_: streak, green squares, commit graph, GitHub graph
+
+**Update**:
+A public GitHub Gist, shown on Home as a social-style post: description as title (filename if the description is empty), first file as body, owner, date, and a link to the Gist. Extra files are not shown on Home. Not a row in a repo data file, and not GitHub's gist embed widget.
+_Avoid_: news, post, article, blog post, feed item, dispatch, embed, gist widget
+
+**Updates**:
+Every public Gist, listed on Home newest first and linked from the header. Distinct from Public GitHub Activity. Omitted from Home and the header when there are no Updates.
+_Avoid_: news feed, blog, changelog, activity feed, news
 
 **Contact**:
 How a visitor reaches Rostomi. The primary action is a WhatsApp button; email, LinkedIn, and a CV download sit under it. The phone number is not shown as text.

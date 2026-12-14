@@ -28,6 +28,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: npm ci
       - run: node scripts/fetch-contributions.mjs
+      - run: node scripts/fetch-gists.mjs
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -6,7 +6,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "fetch-contributions": "node scripts/fetch-contributions.mjs"
+    "test": "node --test src/lib/gists.test.js",
+    "fetch-contributions": "node scripts/fetch-contributions.mjs",
+    "fetch-gists": "node scripts/fetch-gists.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
